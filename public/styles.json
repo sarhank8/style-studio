@@ -1,0 +1,302 @@
+{
+ "hair": {
+  "m": [
+   {
+    "n": "Buzz cut",
+    "d": "very short evenly clipped hair all over, about 3-6 mm"
+   },
+   {
+    "n": "Crew cut",
+    "d": "short tapered sides, slightly longer top about 2-3 cm, neat, no fringe"
+   },
+   {
+    "n": "Short spiky",
+    "d": "short hair styled upward into small textured spikes"
+   },
+   {
+    "n": "Side part",
+    "d": "neat short sides, longer top combed to one side with a clear side parting"
+   },
+   {
+    "n": "French crop",
+    "d": "short textured top with a short straight fringe across the forehead, faded sides"
+   },
+   {
+    "n": "Middle part",
+    "d": "medium-length hair parted in the middle, falling to both sides over the ears"
+   },
+   {
+    "n": "Classic taper",
+    "d": "sides and back gradually tapered shorter, natural medium top"
+   },
+   {
+    "n": "Textured crop",
+    "d": "short choppy textured top with a forward fringe, faded sides"
+   },
+   {
+    "n": "Undercut",
+    "d": "very short shaved sides with a much longer top, sharp contrast"
+   },
+   {
+    "n": "Slick back",
+    "d": "hair combed straight back with gel, neat and glossy"
+   },
+   {
+    "n": "Quiff",
+    "d": "short sides, front hair swept up and back in a voluminous quiff"
+   },
+   {
+    "n": "Messy",
+    "d": "medium-length tousled messy hair with natural texture and volume"
+   },
+   {
+    "n": "Curly",
+    "d": "medium-length natural curls with volume on top"
+   },
+   {
+    "n": "Long layered",
+    "d": "long layered hair reaching the shoulders, covering the ears"
+   },
+   {
+    "n": "Mullet",
+    "d": "short top and sides with long hair at the back reaching the neck"
+   },
+   {
+    "n": "Wolf cut",
+    "d": "shaggy layered hair with a voluminous crown, wispy face-framing layers, choppy ends, length covering the ears and reaching the neck"
+   },
+   {
+    "n": "Curtain haircut",
+    "d": "medium hair parted in the middle falling like curtains around the face"
+   },
+   {
+    "n": "Shag cut",
+    "d": "messy layered medium-length hair with a textured fringe"
+   },
+   {
+    "n": "Man bun",
+    "d": "longer hair tied up into a bun on top of the head, sides pulled back"
+   },
+   {
+    "n": "Ponytail",
+    "d": "hair pulled back and tied into a ponytail"
+   },
+   {
+    "n": "Dreadlocks",
+    "d": "hair in long rope-like dreadlocks"
+   },
+   {
+    "n": "High fade",
+    "d": "sides faded to skin high above the ears, longer textured top"
+   },
+   {
+    "n": "Low fade",
+    "d": "sides faded low around the ears, medium-length top"
+   },
+   {
+    "n": "Skin fade",
+    "d": "sides and back faded to bare skin, short top"
+   },
+   {
+    "n": "Afro",
+    "d": "large rounded natural afro-textured hair"
+   },
+   {
+    "n": "Pompadour",
+    "d": "high voluminous front swept up and back, short faded sides"
+   },
+   {
+    "n": "Mohawk",
+    "d": "shaved sides with a strip of longer hair standing up along the centre"
+   }
+  ],
+  "f": [
+   {
+    "n": "Pixie cut",
+    "d": "very short cropped cut with short layers and a side-swept fringe"
+   },
+   {
+    "n": "Bob",
+    "d": "chin-length straight bob, even all around"
+   },
+   {
+    "n": "Long bob",
+    "d": "collarbone-length straight lob"
+   },
+   {
+    "n": "Long straight",
+    "d": "long straight hair past the shoulders, middle part"
+   },
+   {
+    "n": "Long wavy",
+    "d": "long loose waves past the shoulders"
+   },
+   {
+    "n": "Shoulder length",
+    "d": "straight hair ending at the shoulders with slight layers"
+   },
+   {
+    "n": "Layered",
+    "d": "long hair with many soft layers framing the face"
+   },
+   {
+    "n": "Curly bob",
+    "d": "chin-length bouncy curls"
+   },
+   {
+    "n": "Long curly",
+    "d": "long defined curls past the shoulders"
+   },
+   {
+    "n": "Long with bangs",
+    "d": "long straight hair with full bangs across the forehead"
+   },
+   {
+    "n": "Bob with bangs",
+    "d": "chin-length bob with full bangs"
+   },
+   {
+    "n": "Ponytail",
+    "d": "hair pulled back and tied into a ponytail"
+   },
+   {
+    "n": "Bun",
+    "d": "hair gathered into a neat bun on top of the head"
+   },
+   {
+    "n": "Top knot",
+    "d": "hair twisted into a knot on top of the head"
+   },
+   {
+    "n": "Braid",
+    "d": "one long braid over the shoulder"
+   },
+   {
+    "n": "Pigtails",
+    "d": "two pigtails, one on each side"
+   },
+   {
+    "n": "Half-up",
+    "d": "long hair with the top half tied up"
+   },
+   {
+    "n": "Updo",
+    "d": "hair pinned up into an elegant updo"
+   },
+   {
+    "n": "Shag",
+    "d": "layered messy shag with curtain bangs"
+   },
+   {
+    "n": "Side swept",
+    "d": "hair swept to one side with a deep side parting"
+   },
+   {
+    "n": "Afro",
+    "d": "large rounded natural afro-textured hair"
+   }
+  ]
+ },
+ "beard": [
+  {
+   "n": "Clean shaven",
+   "d": "smooth skin, no facial hair"
+  },
+  {
+   "n": "Stubble",
+   "d": "short 2-3 day stubble"
+  },
+  {
+   "n": "Short trimmed beard",
+   "d": "short neatly trimmed beard"
+  },
+  {
+   "n": "Medium trimmed beard",
+   "d": "medium-length neatly trimmed full beard"
+  },
+  {
+   "n": "Long trimmed beard",
+   "d": "long neatly trimmed beard hanging well below the chin"
+  },
+  {
+   "n": "Full beard",
+   "d": "full thick beard covering cheeks, jaw and chin"
+  },
+  {
+   "n": "Ducktail beard",
+   "d": "full beard shaped to a point at the chin"
+  },
+  {
+   "n": "French fork beard",
+   "d": "full beard split into two points at the chin"
+  },
+  {
+   "n": "Extended goatee",
+   "d": "goatee with moustache extending along the jaw, bare cheeks"
+  },
+  {
+   "n": "Goatee",
+   "d": "moustache joined with hair on the chin, bare cheeks"
+  },
+  {
+   "n": "Circle beard",
+   "d": "moustache connected to a chin goatee forming a circle around the mouth"
+  },
+  {
+   "n": "Imperial beard",
+   "d": "long upturned moustache with a chin tuft"
+  },
+  {
+   "n": "Van Dyke beard",
+   "d": "pointed goatee with a separate thin moustache"
+  },
+  {
+   "n": "Chevron moustache",
+   "d": "thick broad moustache covering the upper lip, no beard"
+  },
+  {
+   "n": "Horseshoe moustache",
+   "d": "moustache with vertical sides extending down past the mouth"
+  },
+  {
+   "n": "Gunslinger beard",
+   "d": "horseshoe moustache joined to sideburns"
+  },
+  {
+   "n": "Chin strap beard",
+   "d": "thin strip of beard along the jawline plus a moustache"
+  },
+  {
+   "n": "Anchor beard",
+   "d": "thin line along the jaw ending in a pointed chin beard, with a moustache"
+  },
+  {
+   "n": "Balbo beard",
+   "d": "moustache and chin beard with no sideburns"
+  },
+  {
+   "n": "Mutton chops",
+   "d": "long sideburns down the cheeks, bare chin"
+  },
+  {
+   "n": "Friendly mutton chops",
+   "d": "long sideburns joined with a moustache, bare chin"
+  },
+  {
+   "n": "Dutch beard",
+   "d": "full beard with no moustache"
+  },
+  {
+   "n": "Garibaldi beard",
+   "d": "full wide rounded beard with a long bushy chin"
+  },
+  {
+   "n": "Verdi beard",
+   "d": "rounded medium beard with a moustache"
+  },
+  {
+   "n": "Bandholz beard",
+   "d": "very long full thick beard reaching the chest"
+  }
+ ]
+}
